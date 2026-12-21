@@ -1,0 +1,2 @@
+This is the test3.txt file 
+Added the new line 
